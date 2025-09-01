@@ -1,0 +1,130 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf6e3;
+  color: #333;
+  padding: 20px;
+  margin: 0;
+}
+
+header h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 15px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #2980b9;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+ul {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #ccc;
+}
+h2 {
+  color: #6c3483;
+  margin-bottom: 15px;
+}
+
+details {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+  color: #2e86c1;
+}
+
+summary:hover {
+  text-decoration: underline;
+}
+
+details[open] {
+  background-color: #f0f8ff;
+}
+
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  nav ul {
+    display: block;
+    padding: 0;
+  }
+
+  nav ul li {
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 8px;
+    background-color: #eee;
+    border-radius: 5px;
+  }
+
+  table, th, td {
+    display: block;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  iframe {
+    width: 100%;
+    height: 250px;
+  }
+
+  form input, form textarea, form button {
+    width: 100%;
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  details {
+    font-size: 0.95rem;
+  }
+}
